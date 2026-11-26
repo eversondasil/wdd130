@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Questionário sobre conhecimentos básicos de HTML e CSS para o curso WDD 130.">
+    <meta name="author" content="Everson da Silva">
+
+    <title>Questionário HTML e CSS | WDD 130</title>
+
+    <link rel="stylesheet" href="estilos/questionario.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Questionário HTML e CSS</h1>
+        <p>Teste seus conhecimentos em desenvolvimento web.</p>
+    </header>
+
+    <main>
+
+        <form>
+
+            <!-- Pergunta 1: entrada de texto -->
+
+            <label for="q1">
+                <strong>1.</strong> Qual atributo HTML identifica
+                exclusivamente um elemento?
+            </label>
+
+            <input type="text" id="q1" name="q1" required>
+
+            <!-- Pergunta 2: resposta curta -->
+
+            <label for="q2">
+                <strong>2.</strong> Explique a diferença entre
+                padding e margin no CSS.
+            </label>
+
+            <textarea id="q2" name="q2" rows="5" required></textarea>
+
+            <!-- Pergunta 3: lista suspensa -->
+
+            <label for="q3">
+                <strong>3.</strong> Qual propriedade CSS altera
+                a cor de fundo de um elemento?
+            </label>
+
+            <select id="q3" name="q3" required>
+                <option value="" selected disabled>Escolha uma opção...</option>
+                <option value="color">color</option>
+                <option value="background-color">background-color</option>
+                <option value="font-size">font-size</option>
+                <option value="border">border</option>
+            </select>
+
+            <!-- Pergunta 4: entrada numérica -->
+
+            <label for="q4">
+                <strong>4.</strong> Quantos pixels de espaçamento
+                interno são aplicados em cada lado na declaração abaixo?
+            </label>
+
+            <pre><code>padding: 20px;</code></pre>
+
+            <input type="number" id="q4" name="q4"
+                min="0" step="1" required>
+
+            <!-- Botão de envio -->
+
+            <button type="submit">Enviar Questionário</button>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 | Everson da Silva | WDD 130</p>
+    </footer>
+
+</body>
+
+</html>
