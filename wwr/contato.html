@@ -1,0 +1,296 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Entre em contato com a Rafting Aventura, conheça nossa equipe, esclareça suas dúvidas e solicite informações sobre reservas e passeios.">
+    <meta name="author" content="Everson da Silva">
+
+    <title>Fale Conosco | Rafting Aventura</title>
+
+    <link rel="stylesheet" href="estilos/rafting.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+        <img src="imagens/logo-rafting.png"
+            alt="Logotipo da empresa Rafting Aventura"
+            width="150">
+
+        <nav>
+            <a href="index.html">Página Inicial</a>
+            <a href="sobre.html">Sobre Nós</a>
+            <a href="passeios.html">Passeios</a>
+            <a href="contato.html">Fale Conosco</a>
+        </nav>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="pagina-contato">
+
+        <h1>Fale Conosco</h1>
+
+        <p class="introducao-contato">
+            Estamos prontos para ajudar você a planejar
+            sua próxima aventura nas corredeiras!
+        </p>
+
+        <!-- INFORMAÇÕES DA EMPRESA -->
+        <section class="informacoes-contato">
+
+            <div class="dados-empresa">
+
+                <h2>Rafting Aventura</h2>
+
+                <p>
+                    <strong>Endereço:</strong><br>
+                    Uberlândia, Minas Gerais, Brasil
+                </p>
+
+                <p>
+                    <strong>Telefone:</strong><br>
+                    <a href="tel:+5534999990000">
+                        (34) 99999-0000
+                    </a>
+                </p>
+
+                <p>
+                    <strong>E-mail:</strong><br>
+                    <a href="mailto:contato@raftingaventura.example">
+                        contato@raftingaventura.example
+                    </a>
+                </p>
+
+                <p>
+                    <strong>Horário de atendimento:</strong><br>
+                    Segunda a sábado, das 8h às 18h.
+                </p>
+
+            </div>
+
+            <div class="mapa-contato">
+
+                <iframe
+                    src="https://maps.google.com/maps?q=Uberlandia,Minas%20Gerais,Brasil&z=13&output=embed"
+                    title="Mapa de localização da Rafting Aventura em Uberlândia"
+                    loading="lazy"
+                    allowfullscreen>
+                </iframe>
+
+            </div>
+
+        </section>
+
+        <!-- FUNCIONÁRIOS -->
+        <section class="equipe-contato">
+
+            <h2>Conheça Nossa Equipe</h2>
+
+            <div class="funcionarios-contato">
+
+                <figure>
+                    <img src="imagens/funcionario1.jpg"
+                        alt="Carlos, gerente de operações"
+                        width="300" height="300"
+                        loading="lazy">
+
+                    <figcaption>
+                        <strong>Carlos</strong>
+                        <span>Gerente de Operações</span>
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <img src="imagens/funcionario2.jpg"
+                        alt="Mariana, instrutora de rafting"
+                        width="300" height="300"
+                        loading="lazy">
+
+                    <figcaption>
+                        <strong>Mariana</strong>
+                        <span>Instrutora de Rafting</span>
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <img src="imagens/funcionario3.jpg"
+                        alt="Lucas, consultor de reservas"
+                        width="300" height="300"
+                        loading="lazy">
+
+                    <figcaption>
+                        <strong>Lucas</strong>
+                        <span>Consultor de Reservas</span>
+                    </figcaption>
+                </figure>
+
+            </div>
+
+        </section>
+
+        <!-- FORMULÁRIO DE CONTATO -->
+        <section class="secao-formulario">
+
+            <h2>Envie Sua Mensagem</h2>
+
+            <form class="formulario-contato" method="post">
+
+                <!-- Nome -->
+                <div class="campo-contato">
+
+                    <label for="nome">Nome completo:</label>
+
+                    <input type="text"
+                        id="nome"
+                        name="nome"
+                        autocomplete="name"
+                        required>
+
+                </div>
+
+                <!-- E-mail -->
+                <div class="campo-contato">
+
+                    <label for="email">E-mail:</label>
+
+                    <input type="email"
+                        id="email"
+                        name="email"
+                        autocomplete="email"
+                        required>
+
+                </div>
+
+                <!-- Finalidade da mensagem -->
+                <fieldset class="finalidade-contato">
+
+                    <legend>Finalidade da mensagem</legend>
+
+                    <div class="opcao-contato">
+
+                        <input type="radio"
+                            id="consulta"
+                            name="finalidade"
+                            value="consulta"
+                            required>
+
+                        <label for="consulta">
+                            Consulta Geral
+                        </label>
+
+                    </div>
+
+                    <div class="opcao-contato">
+
+                        <input type="radio"
+                            id="reserva"
+                            name="finalidade"
+                            value="reserva">
+
+                        <label for="reserva">
+                            Pergunta sobre Reserva
+                        </label>
+
+                    </div>
+
+                    <div class="opcao-contato">
+
+                        <input type="radio"
+                            id="sugestao"
+                            name="finalidade"
+                            value="sugestao">
+
+                        <label for="sugestao">
+                            Sugestão de Site
+                        </label>
+
+                    </div>
+
+                </fieldset>
+
+                <!-- Mensagem -->
+                <div class="campo-contato">
+
+                    <label for="mensagem">Mensagem:</label>
+
+                    <textarea
+                        id="mensagem"
+                        name="mensagem"
+                        rows="6"
+                        required></textarea>
+
+                </div>
+
+                <!-- Newsletter -->
+                <div class="opcao-contato">
+
+                    <input type="checkbox"
+                        id="newsletter"
+                        name="newsletter"
+                        value="sim">
+
+                    <label for="newsletter">
+                        Quero receber a newsletter mensal
+                    </label>
+
+                </div>
+
+                <!-- Botão de envio -->
+                <button type="submit">
+                    Enviar Mensagem
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+
+        <p>
+            &copy; 2026 | Rafting Aventura | Everson da Silva
+        </p>
+
+        <nav class="redes-sociais">
+
+            <a href="https://www.facebook.com/"
+                target="_blank"
+                rel="noopener noreferrer">
+
+                <img src="imagens/facebook.svg"
+                    alt="Facebook">
+
+            </a>
+
+            <a href="https://www.instagram.com/"
+                target="_blank"
+                rel="noopener noreferrer">
+
+                <img src="imagens/instagram.svg"
+                    alt="Instagram">
+
+            </a>
+
+            <a href="https://www.youtube.com/"
+                target="_blank"
+                rel="noopener noreferrer">
+
+                <img src="imagens/youtube.svg"
+                    alt="YouTube">
+
+            </a>
+
+        </nav>
+
+    </footer>
+
+</body>
+
+</html>
