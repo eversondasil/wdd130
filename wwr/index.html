@@ -1,20 +1,209 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="utf-8">
+
+<head>
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Site de Rafting | WDD 130</title>
-  </head>
-  <body>
+
+    <meta name="description"
+          content="Descubra a Rafting Aventura, conheça nossos passeios pelas corredeiras e viva experiências emocionantes em contato com a natureza.">
+
+    <meta name="author" content="Everson da Silva">
+
+    <title>Página Inicial | Rafting Aventura</title>
+
+    <link rel="stylesheet" href="estilos/rafting.css">
+</head>
+
+<body>
+
+    <!-- Cabeçalho -->
     <header>
-      <h1>Site de Rafting - Em Breve</h1>
+
+        <img src="imagens/logo-rafting.png"
+             alt="Logotipo da empresa Rafting Aventura"
+             width="150">
+
+        <nav>
+            <a href="index.html">Página Inicial</a>
+            <a href="sobre.html">Sobre Nós</a>
+            <a href="passeios.html">Passeios</a>
+            <a href="contato.html">Fale Conosco</a>
+        </nav>
+
     </header>
-    <main>
-      <p>Esta página será desenvolvida nas próximas tarefas da disciplina WDD 130.</p>
-      <p><a href="../index.html">Voltar para a Página Inicial</a></p>
+
+    <!-- Conteúdo principal -->
+    <main class="pagina-inicial">
+
+        <!-- Imagem principal -->
+        <div class="hero hero-inicio">
+
+            <img src="imagens/rafting10-1024.jpg"
+                 alt="Equipe de rafting navegando pelas corredeiras de um rio">
+
+            <h1>Viva uma aventura inesquecível!</h1>
+
+        </div>
+
+        <!-- Newsletter e chamada para ação -->
+        <div class="inicio-acoes">
+
+            <section class="newsletter">
+
+                <h2>Receba nossas novidades</h2>
+
+                <p>
+                    Inscreva-se para conhecer nossos passeios,
+                    novidades e experiências de rafting.
+                </p>
+
+                <form class="formulario-newsletter" method="post">
+
+                    <div class="campo-contato">
+
+                        <label for="nome-newsletter">Nome</label>
+
+                        <input type="text"
+                               id="nome-newsletter"
+                               name="nome"
+                               autocomplete="name"
+                               required>
+
+                    </div>
+
+                    <div class="campo-contato">
+
+                        <label for="email-newsletter">E-mail</label>
+
+                        <input type="email"
+                            id="email-newsletter"
+                            name="email"
+                            autocomplete="email"
+                            pattern="[^@\s]+@[^@\s]+\.[^@\s]+"
+                            title="Informe um e-mail válido. Exemplo: nome@exemplo.com"
+                            required>
+
+                    </div>
+
+                    <button type="submit">
+                        Inscrever-se
+                    </button>
+
+                </form>
+
+            </section>
+
+            <section class="chamada-aventura">
+
+                <h2>Sua próxima aventura começa aqui!</h2>
+
+                <p>
+                    Descubra paisagens incríveis, supere desafios
+                    e compartilhe momentos inesquecíveis com
+                    sua família e seus amigos.
+                </p>
+
+                <p>
+                    Temos experiências para diferentes níveis
+                    de habilidade e perfis de aventureiros.
+                </p>
+
+                <a class="botao-aventura" href="passeios.html">
+                    Conheça nossos passeios
+                </a>
+
+            </section>
+
+        </div>
+
+        <!-- Propósito e ofertas da empresa -->
+        <section class="experiencias-inicio">
+
+            <h2>Por que escolher a Rafting Aventura?</h2>
+
+            <div class="experiencias-grid">
+
+                <article>
+
+                    <img src="imagens/rafting53-600.jpg"
+                         alt="Equipe praticando rafting nas corredeiras"
+                         loading="lazy">
+
+                    <h3>Aventura e natureza</h3>
+
+                    <p>
+                        Explore rios, paisagens naturais e corredeiras
+                        emocionantes. Nossos passeios proporcionam
+                        contato com a natureza, diversão e experiências
+                        que ficarão na memória.
+                    </p>
+
+                </article>
+
+                <article>
+
+                    <img src="imagens/rafting58-600.jpg"
+                         alt="Paisagem natural de um rio para rafting"
+                         loading="lazy">
+
+                    <h3>Segurança e diversão</h3>
+
+                    <p>
+                        Valorizamos a segurança, o trabalho em equipe
+                        e o respeito à natureza. Nossas atividades
+                        incluem orientações e acompanhamento para
+                        proporcionar uma experiência responsável.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
     </main>
+
+    <!-- Rodapé -->
     <footer>
-      <p>&copy;2026 🌴 Everson da Silva 🌴 Uberlândia, Minas Gerais, Brasil</p>
+
+        <p>
+            &copy; 2026 | Rafting Aventura | Everson da Silva
+        </p>
+
+        <nav class="redes-sociais">
+
+            <a href="https://www.facebook.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <img src="imagens/facebook.svg"
+                     alt="Facebook">
+
+            </a>
+
+            <a href="https://www.instagram.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <img src="imagens/instagram.svg"
+                     alt="Instagram">
+
+            </a>
+
+            <a href="https://www.youtube.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <img src="imagens/youtube.svg"
+                     alt="YouTube">
+
+            </a>
+
+        </nav>
+
     </footer>
-  </body>
+
+</body>
 </html>

@@ -698,3 +698,411 @@ footer .redes-sociais a:hover {
         padding: 16px;
     }
 }
+
+/* =========================================
+   PÁGINA INICIAL - SEMANA 06
+   ========================================= */
+
+/* Imagem principal */
+
+.hero-inicio > img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+}
+
+.hero-inicio h1 {
+    position: absolute;
+    top: 40%;
+    left: 0;
+    width: 100%;
+    padding: 24px 16px;
+    font-size: 2.5rem;
+    background-color: rgb(0 48 73 / 90%);
+    color: white;
+}
+
+/* Newsletter e chamada para ação */
+
+.inicio-acoes {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin: 32px 16px;
+}
+
+.inicio-acoes section {
+    margin: 0;
+    padding: 24px;
+    border-radius: 8px;
+}
+
+.newsletter {
+    background-color: #f2f7fa;
+    border: 1px solid #d5e4ed;
+}
+
+.newsletter p {
+    margin: 0 0 20px;
+    padding: 0;
+}
+
+/* Formulário da newsletter */
+
+.formulario-newsletter {
+    display: grid;
+    gap: 16px;
+}
+
+.formulario-newsletter button {
+    width: 100%;
+    padding: 14px;
+    background-color: var(--cor-primaria);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.formulario-newsletter button:hover {
+    background-color: var(--cor-destaque2);
+    color: var(--cor-primaria);
+}
+
+/* Chamada para ação */
+
+.chamada-aventura {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--cor-primaria);
+    color: white;
+    text-align: center;
+}
+
+.chamada-aventura h2 {
+    color: white;
+    font-size: 1.8rem;
+}
+
+.chamada-aventura p {
+    margin: 0 0 16px;
+    padding: 0;
+}
+
+.botao-aventura {
+    display: inline-block;
+    padding: 15px 24px;
+    margin-top: 16px;
+    background-color: var(--cor-destaque2);
+    color: var(--cor-primaria);
+    border-radius: 5px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+}
+
+.botao-aventura:hover {
+    background-color: white;
+    color: var(--cor-primaria);
+}
+
+/* Acessibilidade */
+
+.formulario-newsletter input:focus-visible,
+.formulario-newsletter button:focus-visible {
+    outline: 2px solid var(--cor-primaria);
+    outline-offset: 3px;
+}
+
+.botao-aventura:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 4px;
+}
+
+/* =========================================
+   EXPERIÊNCIAS - CSS GRID
+   ========================================= */
+
+.experiencias-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 24px;
+}
+
+.experiencias-grid article {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #f2f7fa;
+    border: 1px solid #d5e4ed;
+    border-radius: 8px;
+}
+
+.experiencias-grid img {
+    display: block;
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.experiencias-grid h3 {
+    margin: 20px 16px 10px;
+    color: var(--cor-primaria);
+    font-family: var(--fonte-titulo);
+    font-size: 1.4rem;
+    text-align: center;
+}
+
+.experiencias-grid p {
+    margin: 0;
+    padding: 0 20px 24px;
+    line-height: 1.6;
+}
+
+/* =========================================
+   RESPONSIVIDADE - PÁGINA INICIAL
+   ========================================= */
+
+@media (max-width: 700px) {
+
+    .hero-inicio > img {
+        height: 300px;
+    }
+
+    .hero-inicio h1 {
+        position: absolute;
+        top: 35%;
+        font-size: 1.6rem;
+        padding: 16px;
+    }
+
+    .inicio-acoes,
+    .experiencias-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .inicio-acoes {
+        margin: 20px 12px;
+        gap: 16px;
+    }
+
+    .inicio-acoes section {
+        padding: 20px;
+    }
+
+    .experiencias-grid img {
+        height: 220px;
+    }
+
+}
+
+/* =========================================
+   PÁGINA PASSEIOS - SEMANA 06
+   ========================================= */
+
+.pagina-passeios {
+    padding: 20px;
+}
+
+.pagina-passeios h1 {
+    margin-top: 20px;
+    font-size: 2.5rem;
+}
+
+.introducao-passeios {
+    max-width: 850px;
+    margin: 20px auto;
+    text-align: center;
+    line-height: 1.6;
+}
+
+/* =========================================
+   CARTÕES DOS PASSEIOS - CSS GRID
+   ========================================= */
+
+.roteiros-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 24px;
+}
+
+.cartao-passeio {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #f2f7fa;
+    border: 1px solid #d5e4ed;
+    border-radius: 8px;
+}
+
+.cartao-passeio img {
+    display: block;
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.detalhes-passeio {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 20px;
+}
+
+.detalhes-passeio h3 {
+    margin-bottom: 16px;
+    color: var(--cor-primaria);
+    font-family: var(--fonte-titulo);
+    font-size: 1.4rem;
+    text-align: center;
+}
+
+.detalhes-passeio p {
+    margin: 0 0 16px;
+    padding: 0;
+    line-height: 1.6;
+}
+
+.detalhes-passeio ul {
+    margin: 0 0 20px;
+    padding-left: 20px;
+    line-height: 1.8;
+}
+
+.detalhes-passeio .preco-passeio {
+    margin: auto 0 0;
+    padding: 14px 8px;
+    background-color: var(--cor-primaria);
+    color: white;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* =========================================
+   TABELA COMPARATIVA DOS PASSEIOS
+   ========================================= */
+
+.secao-comparacao > p {
+    text-align: center;
+    line-height: 1.6;
+}
+
+.tabela-responsiva {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.tabela-passeios {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+.tabela-passeios caption {
+    padding: 12px;
+    color: var(--cor-primaria);
+    font-weight: bold;
+    text-align: left;
+}
+
+.tabela-passeios th,
+.tabela-passeios td {
+    padding: 16px 12px;
+    border: 1px solid #b5c7d1;
+    text-align: center;
+    line-height: 1.5;
+}
+
+.tabela-passeios thead {
+    background-color: var(--cor-primaria);
+    color: white;
+}
+
+.tabela-passeios tbody tr:nth-child(odd) {
+    background-color: #f2f7fa;
+}
+
+.tabela-passeios tbody th {
+    text-align: left;
+}
+
+.tabela-passeios tbody tr:hover {
+    background-color: #e1edf4;
+}
+
+.observacao-passeios {
+    font-size: 0.95rem;
+    font-style: italic;
+}
+
+/* =========================================
+   CHAMADA PARA AÇÃO
+   ========================================= */
+
+.chamada-passeios {
+    margin: 32px 16px;
+    padding: 32px 24px;
+    border-radius: 8px;
+}
+
+.chamada-passeios p {
+    max-width: 750px;
+}
+
+/* =========================================
+   RESPONSIVIDADE - PÁGINA PASSEIOS
+   ========================================= */
+
+@media (max-width: 900px) {
+
+    .roteiros-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .pagina-passeios {
+        padding: 12px;
+    }
+
+    .pagina-passeios h1 {
+        font-size: 2rem;
+    }
+
+    .roteiros-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cartao-passeio img {
+        height: 230px;
+    }
+
+    .detalhes-passeio {
+        padding: 18px;
+    }
+
+    .tabela-passeios th,
+    .tabela-passeios td {
+        padding: 12px;
+        font-size: 0.9rem;
+    }
+
+    .chamada-passeios {
+        margin: 20px 12px;
+        padding: 24px 16px;
+    }
+
+}

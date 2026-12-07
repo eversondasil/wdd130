@@ -157,12 +157,13 @@
                 <div class="campo-contato">
 
                     <label for="email">E-mail:</label>
-
                     <input type="email"
                         id="email"
                         name="email"
                         autocomplete="email"
-                        required>
+                        pattern="[^@\s]+@[^@\s]+\.[^@\s]+"
+                        title="Informe um e-mail válido. Exemplo: nome@exemplo.com"
+                         required>
 
                 </div>
 
